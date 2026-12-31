@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PinRange</string>
+    <string name="lang_ko">KO</string>
+    <string name="lang_en">EN</string>
+    <string name="unit_yds">yds</string>
+    <string name="unit_m">m</string>
+    <string name="save">저장</string>
+    <string name="cancel">취소</string>
+    <string name="apply">적용</string>
+    <string name="undo">되돌리기</string>
+    <string name="deleted">삭제됨</string>
+    <string name="today">오늘</string>
+    <string name="yesterday">어제</string>
+
+    <!-- Hero / home -->
+    <string name="hero_pre">핀을 찍으면,</string>
+    <string name="hero_accent">거리가 보입니다.</string>
+    <string name="hero_plays_like">경사 적용 %1$s</string>
+    <string name="hero_sub">깃대를 촬영하고 위·아래 끝을 표시하면 정직한 거리 범위와 경사 보정(플레이스 라이크)까지 알려드립니다.</string>
+    <string name="how_title">사용 방법</string>
+    <string name="how_1">공 뒤에 서서 깃대를 세로로, 최대한 수평에 맞춰 프레임에 담으세요.</string>
+    <string name="how_2">깃대 꼭대기와 바닥을 차례로 탭하세요. 핀치 확대, 핀 드래그, 1픽셀 미세 조정이 됩니다.</string>
+    <string name="how_3">거리 범위·경사 보정·추천 클럽을 확인하고 기록에 저장하세요.</string>
+    <string name="take_photo">사진 찍기</string>
+    <string name="upload_photo">사진 불러오기</string>
+    <string name="calibrate">보정하기</string>
+    <string name="settings_title">설정</string>
+    <string name="flag_height">깃대 높이</string>
+    <string name="bag">골프 백</string>
+    <string name="bag_sub">클럽 %1$d개 · 비거리 수정 가능</string>
+    <string name="calibration_title">렌즈 보정</string>
+    <string name="calibration_none">아직 보정한 렌즈가 없습니다</string>
+    <string name="calibration_factor_fmt">%1$s · ×%2$s</string>
+    <string name="calibration_list">보정됨: %1$s</string>
+
+    <!-- Log -->
+    <string name="log_title">거리 기록</string>
+    <string name="log_empty">아직 기록이 없습니다. 사진을 찍거나 불러와 시작하세요.</string>
+    <string name="log_straight_plays">직선 %1$s · 경사 적용 %2$s</string>
+    <string name="log_straight_only">직선 %1$s</string>
+    <string name="log_meta_lens">렌즈 %1$s · 화각 %2$s°</string>
+    <string name="log_meta_club">추천 클럽 %1$s</string>
+    <string name="delete_estimate">기록 삭제</string>
+    <string name="disclaimer">사진 추정치는 근사값이며 대회 규정에서 허용하는 거리측정기가 아닙니다. 레이저 거리측정기는 직선 거리를 직접 측정합니다. 경사(플레이스 라이크) 보정은 어림값입니다.</string>
+    <string name="photo_error">사진을 읽지 못했습니다. 다른 사진을 시도해 보세요.</string>
+
+    <!-- Flag height dialog -->
+    <string name="flag_height_dialog_title">깃대 높이</string>
+    <string name="flag_height_hint">높이 (%1$s)</string>
+    <string name="flag_height_invalid">5~12 ft(1.5~3.7 m) 사이 값을 입력하세요</string>
+
+    <!-- Bag dialog -->
+    <string name="bag_dialog_title">내 골프 백</string>
+    <string name="bag_dialog_hint">클럽별 평균 비거리를 %1$s 단위로 입력하세요. 사용하지 않는 클럽은 0으로 두세요.</string>
+    <string name="bag_reset">기본값으로 되돌리기</string>
+    <string name="bag_invalid">0~400 %1$s 사이 거리를 입력하세요</string>
+
+    <!-- Calibration -->
+    <string name="cal_dialog_title">보정 마법사</string>
+    <string name="cal_dialog_body">깃대까지의 거리를 아는 지점(예: 100 yd 표지판)에 서서 렌즈를 고른 뒤, 사진을 찍거나 불러와 깃대를 표시하세요. 해당 렌즈의 배율이 저장됩니다.</string>
+    <string name="cal_distance_label">아는 거리 (%1$s)</string>
+    <string name="cal_lens_label">렌즈</string>
+    <string name="cal_invalid">10~400 %1$s 사이 거리를 입력하세요</string>
+    <string name="cal_banner">%2$s 거리 · %1$s 렌즈 보정 — 깃대를 표시하세요</string>
+    <string name="cal_save_button">보정 저장</string>
+    <string name="cal_saved">보정 저장됨: %1$s → ×%2$s</string>
+
+    <!-- Lens -->
+    <string name="lens_custom">직접 입력</string>
+    <string name="lens_fov">화각 %1$s°</string>
+    <string name="lens_auto">자동</string>
+    <string name="lens_calibrated">보정됨</string>
+    <string name="lens_uncalibrated">보정 안 됨</string>
+    <string name="custom_focal_title">초점거리 직접 입력</string>
+    <string name="custom_focal_label">35mm 환산 초점거리 (mm)</string>
+    <string name="custom_focal_invalid">8~300 mm 사이로 입력하세요</string>
+
+    <!-- Marker placement -->
+    <string name="marker_title">깃대 표시</string>
+    <string name="marker_hint_top">깃대 꼭대기를 탭하세요</string>
+    <string name="marker_hint_base">깃대 바닥(홀)을 탭하세요</string>
+    <string name="marker_hint_adjust">핀을 드래그하거나 핀치로 확대, 아래 방향키로 1픽셀씩 조정하세요</string>
+    <string name="pin_top">위</string>
+    <string name="pin_base">아래</string>
+    <string name="nudge_label">1픽셀 조정</string>
+    <string name="zoom_fmt">확대 %1$s×</string>
+    <string name="zoom_fit">전체</string>
+    <string name="marker_no_distance">두 핀을 모두 놓으면 거리가 계산됩니다</string>
+    <string name="marker_px_fmt">%1$s px</string>
+
+    <!-- Result -->
+    <string name="result_straight">직선 %1$s</string>
+    <string name="result_plays_like">경사 적용 %1$s</string>
+    <string name="result_club">추천 클럽 %1$s</string>
+    <string name="result_club_none">골프 백 비거리를 입력하면 클럽을 추천합니다</string>
+    <string name="result_lens_line">렌즈 %1$s · 화각 %2$s°</string>
+    <string name="result_uncalibrated">보정 안 됨</string>
+    <string name="result_calibrated">보정 ×%1$s</string>
+    <string name="result_estimate_tag">추정</string>
+
+    <!-- Slope -->
+    <string name="slope_label">경사 · 플레이 보정</string>
+    <string name="slope_off">끔</string>
+    <string name="slope_level">평지</string>
+    <string name="slope_uphill">▲ %1$s° 오르막</string>
+    <string name="slope_downhill">▼ %1$s° 내리막</string>
+    <string name="slope_recorded">촬영 시 측정 — 필요하면 조정하세요</string>
+    <string name="slope_upload_hint">업로드 사진 — 필요하면 경사를 직접 맞추세요</string>
+
+    <!-- Save -->
+    <string name="save_to_log">기록에 저장</string>
+
+    <!-- Camera -->
+    <string name="cam_title">깃대 카메라</string>
+    <string name="cam_hint">깃대를 프레임 안에 맞추세요 — 기울기는 플레이 보정에 기록됩니다.</string>
+    <string name="cam_slope_live">경사 %1$s</string>
+    <string name="cam_denied_title">카메라 권한 필요</string>
+    <string name="cam_denied_body">사진을 찍으려면 설정에서 카메라 권한을 허용하세요. 또는 뒤로 가서 사진을 불러오세요.</string>
+    <string name="cam_open_settings">설정 열기</string>
+    <string name="cam_back">뒤로</string>
+    <string name="cam_capturing">처리 중…</string>
+</resources>
