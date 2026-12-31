@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PinRange</string>
+    <string name="lang_ko">KO</string>
+    <string name="lang_en">EN</string>
+    <string name="unit_yds">yds</string>
+    <string name="unit_m">m</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
+    <string name="undo">Undo</string>
+    <string name="deleted">Removed</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+
+    <!-- Hero / home -->
+    <string name="hero_pre">Pin it.</string>
+    <string name="hero_accent">Know it.</string>
+    <string name="hero_plays_like">PLAYS LIKE %1$s</string>
+    <string name="hero_sub">Photograph the flagstick, mark its top and base — get an honest yardage range with a plays-like slope estimate.</string>
+    <string name="how_title">How it works</string>
+    <string name="how_1">Stand behind the ball and frame the flagstick — portrait, as level as you can.</string>
+    <string name="how_2">Tap the flagstick’s top, then its base. Pinch to zoom, drag the pins, or nudge 1 px.</string>
+    <string name="how_3">Read the range, plays-like and club pick — save it to your log.</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="calibrate">Calibrate</string>
+    <string name="settings_title">Settings</string>
+    <string name="flag_height">Flagstick height</string>
+    <string name="bag">Golf bag</string>
+    <string name="bag_sub">%1$d clubs · editable carry distances</string>
+    <string name="calibration_title">Calibration</string>
+    <string name="calibration_none">No lens calibrated yet</string>
+    <string name="calibration_factor_fmt">%1$s · ×%2$s</string>
+    <string name="calibration_list">Calibrated: %1$s</string>
+
+    <!-- Log -->
+    <string name="log_title">Estimate log</string>
+    <string name="log_empty">No estimates yet. Take or upload a photo to start.</string>
+    <string name="log_straight_plays">Straight %1$s · Plays like %2$s</string>
+    <string name="log_straight_only">Straight %1$s</string>
+    <string name="log_meta_lens">Lens %1$s · FOV %2$s°</string>
+    <string name="log_meta_club">Club %1$s</string>
+    <string name="delete_estimate">Delete estimate</string>
+    <string name="disclaimer">Photo estimates are approximate and not tournament-legal — a laser rangefinder measures straight-line distance directly. Slope (“Plays Like”) is a rough estimate only.</string>
+    <string name="photo_error">Couldn’t read that photo. Try another.</string>
+
+    <!-- Flag height dialog -->
+    <string name="flag_height_dialog_title">Flagstick height</string>
+    <string name="flag_height_hint">Height in %1$s</string>
+    <string name="flag_height_invalid">Enter a height between 5 and 12 ft (1.5–3.7 m)</string>
+
+    <!-- Bag dialog -->
+    <string name="bag_dialog_title">My golf bag</string>
+    <string name="bag_dialog_hint">Carry distance for each club in %1$s. Enter 0 to skip a club.</string>
+    <string name="bag_reset">Reset to defaults</string>
+    <string name="bag_invalid">Enter distances between 0 and 400 %1$s</string>
+
+    <!-- Calibration -->
+    <string name="cal_dialog_title">Calibration Wizard</string>
+    <string name="cal_dialog_body">Stand at a known distance from the flagstick (e.g. the 100-yd marker), choose the lens, then take or upload a photo and mark the flagstick. The app saves a scale factor for that lens.</string>
+    <string name="cal_distance_label">Known distance (%1$s)</string>
+    <string name="cal_lens_label">Lens</string>
+    <string name="cal_invalid">Enter a distance between 10 and 400 %1$s</string>
+    <string name="cal_banner">Calibrating %1$s at %2$s — mark the flagstick</string>
+    <string name="cal_save_button">Save Calibration</string>
+    <string name="cal_saved">Calibration saved: %1$s → ×%2$s</string>
+
+    <!-- Lens -->
+    <string name="lens_custom">Custom</string>
+    <string name="lens_fov">FOV %1$s°</string>
+    <string name="lens_auto">Auto</string>
+    <string name="lens_calibrated">Calibrated</string>
+    <string name="lens_uncalibrated">Uncalibrated</string>
+    <string name="custom_focal_title">Custom focal length</string>
+    <string name="custom_focal_label">35mm-equivalent focal length (mm)</string>
+    <string name="custom_focal_invalid">Enter 8–300 mm</string>
+
+    <!-- Marker placement -->
+    <string name="marker_title">Mark the flagstick</string>
+    <string name="marker_hint_top">Tap the TOP of the flagstick</string>
+    <string name="marker_hint_base">Tap the BASE of the flagstick (at the hole)</string>
+    <string name="marker_hint_adjust">Drag a pin, pinch to zoom, or nudge 1 px below</string>
+    <string name="pin_top">TOP</string>
+    <string name="pin_base">BASE</string>
+    <string name="nudge_label">Nudge 1 px</string>
+    <string name="zoom_fmt">Zoom %1$s×</string>
+    <string name="zoom_fit">Fit</string>
+    <string name="marker_no_distance">Place both pins to measure</string>
+    <string name="marker_px_fmt">%1$s px</string>
+
+    <!-- Result -->
+    <string name="result_straight">Straight %1$s</string>
+    <string name="result_plays_like">Plays like %1$s</string>
+    <string name="result_club">Club %1$s</string>
+    <string name="result_club_none">Add bag distances for club picks</string>
+    <string name="result_lens_line">Lens %1$s · FOV %2$s°</string>
+    <string name="result_uncalibrated">uncalibrated</string>
+    <string name="result_calibrated">calibrated ×%1$s</string>
+    <string name="result_estimate_tag">estimate</string>
+
+    <!-- Slope -->
+    <string name="slope_label">Slope · Plays Like</string>
+    <string name="slope_off">Off</string>
+    <string name="slope_level">Level</string>
+    <string name="slope_uphill">▲ %1$s° uphill</string>
+    <string name="slope_downhill">▼ %1$s° downhill</string>
+    <string name="slope_recorded">Recorded at capture — adjust if needed</string>
+    <string name="slope_upload_hint">Uploaded photo — set slope manually if needed</string>
+
+    <!-- Save -->
+    <string name="save_to_log">Save to Log</string>
+
+    <!-- Camera -->
+    <string name="cam_title">Flagstick camera</string>
+    <string name="cam_hint">Fit the flagstick in the frame — tilt is recorded for Plays Like.</string>
+    <string name="cam_slope_live">Slope %1$s</string>
+    <string name="cam_denied_title">Camera access needed</string>
+    <string name="cam_denied_body">Allow camera access in Settings to take a photo — or go back and upload one instead.</string>
+    <string name="cam_open_settings">Open Settings</string>
+    <string name="cam_back">Back</string>
+    <string name="cam_capturing">Processing…</string>
+</resources>
